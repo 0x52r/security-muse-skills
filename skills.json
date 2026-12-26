@@ -4,7 +4,7 @@
     "description": "Run collaborative purple-team exercises where offense and defense work together to validate and improve detection coverage.",
     "category": "security",
     "path": "skills/purple-team",
-    "github_url": "https://github.com/0x52r/awesome-muse-skills/tree/main/skills/purple-team",
+    "github_url": "https://github.com/0x52r/security-muse-skills/tree/main/skills/purple-team",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -13,7 +13,7 @@
     "description": "Apply OWASP frameworks (Top 10, ASVS, SAMM, MASVS, Cheat Sheets) to design, test, and harden web and mobile applications.",
     "category": "security",
     "path": "skills/owasp-security",
-    "github_url": "https://github.com/0x52r/awesome-muse-skills/tree/main/skills/owasp-security",
+    "github_url": "https://github.com/0x52r/security-muse-skills/tree/main/skills/owasp-security",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -22,7 +22,7 @@
     "description": "Conduct ethical open-source intelligence investigations using public data — for due diligence, incident enrichment, and brand protection.",
     "category": "security",
     "path": "skills/osint-investigator",
-    "github_url": "https://github.com/0x52r/awesome-muse-skills/tree/main/skills/osint-investigator",
+    "github_url": "https://github.com/0x52r/security-muse-skills/tree/main/skills/osint-investigator",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -31,7 +31,7 @@
     "description": "Plan and execute authorized red-team operations that emulate real adversaries to test detection and response, with strict scoping and safety controls.",
     "category": "security",
     "path": "skills/red-teamer",
-    "github_url": "https://github.com/0x52r/awesome-muse-skills/tree/main/skills/red-teamer",
+    "github_url": "https://github.com/0x52r/security-muse-skills/tree/main/skills/red-teamer",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -40,7 +40,7 @@
     "description": "Run authorized penetration tests with a defined scope and rules of engagement, and convert findings into prioritized, remediable reports.",
     "category": "security",
     "path": "skills/penetration-tester",
-    "github_url": "https://github.com/0x52r/awesome-muse-skills/tree/main/skills/penetration-tester",
+    "github_url": "https://github.com/0x52r/security-muse-skills/tree/main/skills/penetration-tester",
     "author": "awesome-muse-skills",
     "license": "MIT"
   }
