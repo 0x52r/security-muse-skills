@@ -1,4 +1,4 @@
-# Awesome Muse Skills — security shortlist
+# Security Muse Skills
 
 A trimmed fork of [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills),
 keeping only five security skills, audited file by file on 2026-12-26.
